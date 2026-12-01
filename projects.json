@@ -7,8 +7,8 @@
     "description": "CarPlay Ultra & Android Auto head unit for Linux, macOS and Android, built in Rust + Slint. Multi-session wired + wireless, zero-copy hardware video, low-latency audio.",
     "language": "Rust",
     "types": [],
-    "stargazers_count": 1205,
-    "updated_at": "2026-11-23T20:29:32Z"
+    "stargazers_count": 1261,
+    "updated_at": "2026-11-30T22:36:55Z"
   },
   {
     "name": "esphome-tylo",
@@ -39,6 +39,17 @@
     "updated_at": "2026-11-10T13:08:02Z"
   },
   {
+    "name": "mbp-flicker-fix",
+    "full_name": "f-io/mbp-flicker-fix",
+    "html_url": "https://github.com/f-io/mbp-flicker-fix",
+    "homepage": "",
+    "description": "Fix for a flickering touchbar",
+    "language": "Objective-C",
+    "types": [],
+    "stargazers_count": 3,
+    "updated_at": "2026-11-26T18:30:19Z"
+  },
+  {
     "name": "RUTX-SSL",
     "full_name": "f-io/RUTX-SSL",
     "html_url": "https://github.com/f-io/RUTX-SSL",
@@ -50,17 +61,6 @@
     ],
     "stargazers_count": 3,
     "updated_at": "2026-07-29T15:24:56Z"
-  },
-  {
-    "name": "mbp-flicker-fix",
-    "full_name": "f-io/mbp-flicker-fix",
-    "html_url": "https://github.com/f-io/mbp-flicker-fix",
-    "homepage": "",
-    "description": "Fix for a flickering touchbar",
-    "language": "Objective-C",
-    "types": [],
-    "stargazers_count": 2,
-    "updated_at": "2026-11-01T18:07:47Z"
   },
   {
     "name": "RUTX-GPS",

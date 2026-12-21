@@ -3,12 +3,12 @@
     "name": "LIVI",
     "full_name": "f-io/LIVI",
     "html_url": "https://github.com/f-io/LIVI",
-    "homepage": "https://f-io.dev/LIVI",
-    "description": "CarPlay Ultra & Android Auto head unit for Linux, macOS, Android and iOS, built in Rust + Slint. Multi-session wired + wireless, zero-copy hardware video, low-latency audio.",
+    "homepage": "https://livi.f-io.dev",
+    "description": "CarPlay Ultra & Android Auto head unit for Linux, Android, macOS and iOS – Rust + Slint",
     "language": "Rust",
     "types": [],
-    "stargazers_count": 1350,
-    "updated_at": "2026-12-15T09:57:45Z"
+    "stargazers_count": 1391,
+    "updated_at": "2026-12-21T19:54:09Z"
   },
   {
     "name": "esphome-tylo",
@@ -46,8 +46,8 @@
     "description": "Fix for a flickering touchbar",
     "language": "Objective-C",
     "types": [],
-    "stargazers_count": 3,
-    "updated_at": "2026-11-26T18:30:19Z"
+    "stargazers_count": 4,
+    "updated_at": "2026-12-16T15:08:34Z"
   },
   {
     "name": "RUTX-SSL",
@@ -105,12 +105,12 @@
     "name": "f-io.github.io",
     "full_name": "f-io/f-io.github.io",
     "html_url": "https://github.com/f-io/f-io.github.io",
-    "homepage": "https://f-io.github.io",
+    "homepage": "https://github.f-io.dev",
     "description": "Public landing page",
     "language": "JavaScript",
     "types": [],
     "stargazers_count": 0,
-    "updated_at": "2026-11-10T21:43:10Z"
+    "updated_at": "2026-12-18T10:48:56Z"
   },
   {
     "name": "miele-m636ec",
